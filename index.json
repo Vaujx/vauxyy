@@ -1,0 +1,18 @@
+{
+  "name": "vauxyy",
+  "schema": 1,
+  "sources": [
+    {
+      "id": "manhuaus",
+      "name": "ManhuaUS",
+      "lang": "en",
+      "engine": "madara",
+      "baseUrl": "https://manhuaus.com",
+      "nsfw": false,
+      "render": "http",
+      "version": 1,
+      "options": { "listPath": "manga" },
+      "note": "Unverified: written without access to the site (it blocks bots). If lists or chapters come up empty, check the engine and listPath."
+    }
+  ]
+}
