@@ -11,8 +11,158 @@
       "nsfw": false,
       "render": "http",
       "version": 1,
-      "options": { "listPath": "manga" },
+      "options": {
+        "listPath": "manga"
+      },
       "note": "Unverified: written without access to the site (it blocks bots). If lists or chapters come up empty, check the engine and listPath."
+    },
+    {
+      "lang": "en",
+      "nsfw": false,
+      "render": "http",
+      "version": 1,
+      "options": {
+        "listPath": "manga"
+      },
+      "note": "Madara site. Includes some mature series.",
+      "id": "mangaread",
+      "name": "MangaRead",
+      "engine": "madara",
+      "baseUrl": "https://www.mangaread.org"
+    },
+    {
+      "lang": "en",
+      "nsfw": false,
+      "render": "http",
+      "version": 1,
+      "options": {
+        "listPath": "kissmanga"
+      },
+      "note": "Madara site; its series live under /kissmanga/.",
+      "id": "kissmanga",
+      "name": "KissManga",
+      "engine": "madara",
+      "baseUrl": "https://kissmanga.in"
+    },
+    {
+      "lang": "en",
+      "nsfw": true,
+      "render": "browser",
+      "version": 1,
+      "options": {
+        "sections": "Trending|/manga?orderby=trending;All|/manga",
+        "pageParam": "page",
+        "searchPath": "/home?s={query}&post_type=wp-manga",
+        "listWait": "a[href*='/manga/']"
+      },
+      "note": "Chapter list loads with JavaScript, so it is read with the built-in browser. Has explicit titles. Unverified: written without being able to open the site from here. If lists or chapters come up empty, adjust the options.",
+      "id": "manhwafan",
+      "name": "ManhwaFan (ManhwaClan)",
+      "engine": "generic",
+      "baseUrl": "https://www.manhwafan.com"
+    },
+    {
+      "lang": "en",
+      "nsfw": true,
+      "render": "browser",
+      "version": 1,
+      "options": {
+        "sections": "Popular|/manga-list/hot-manga;Latest|/manga-list/latest-manga;New|/manga-list/new-manga;Completed|/manga-list/completed-manga",
+        "pageParam": "page",
+        "chapterHosts": "mangagoku.com",
+        "imageReferer": "https://www.mangagoku.com/",
+        "listWait": "a[href*='/manga/']"
+      },
+      "note": "Chapters are hosted on mangagoku.com. Has a hentai section. Search only filters the list you are looking at. Unverified: written without being able to open the site from here. If lists or chapters come up empty, adjust the options.",
+      "id": "mangakakalot",
+      "name": "MangaKakalot",
+      "engine": "generic",
+      "baseUrl": "https://www.mangakakalot.gg"
+    },
+    {
+      "lang": "en",
+      "nsfw": false,
+      "render": "browser",
+      "version": 1,
+      "options": {
+        "sections": "Browse|/browse",
+        "pageParam": "none",
+        "seriesRegex": "^/series/\\d+/?$",
+        "chapterRegex": "^/series/\\d+/[^/]+/?$",
+        "listWait": "a[href*='/series/']"
+      },
+      "note": "Single-page browse list; search filters it. Unverified: written without being able to open the site from here. If lists or chapters come up empty, adjust the options.",
+      "id": "flamecomics",
+      "name": "Flame Comics",
+      "engine": "generic",
+      "baseUrl": "https://flamecomics.xyz"
+    },
+    {
+      "lang": "en",
+      "nsfw": false,
+      "render": "browser",
+      "version": 1,
+      "options": {
+        "sections": "Series|/browse",
+        "pageParam": "page",
+        "seriesRegex": "^/(?:comics|series)/[^/?#]+/?$",
+        "chapterRegex": "/chapter/",
+        "listWait": "a[href*='/comics/'], a[href*='/series/']"
+      },
+      "note": "Unverified: written without being able to open the site from here. If lists or chapters come up empty, adjust the options.",
+      "id": "asurascans",
+      "name": "Asura Scans",
+      "engine": "generic",
+      "baseUrl": "https://asurascans.com"
+    },
+    {
+      "lang": "en",
+      "nsfw": false,
+      "render": "browser",
+      "version": 1,
+      "options": {
+        "sections": "Popular|/explore",
+        "pageParam": "none",
+        "seriesRegex": "^/manga/[^/?#]+/?$",
+        "chapterRegex": "^/read/",
+        "listWait": "a[href*='/manga/']"
+      },
+      "note": "Reads pages that JavaScript draws. Unverified: written without being able to open the site from here. If lists or chapters come up empty, adjust the options.",
+      "id": "atsu",
+      "name": "Atsu",
+      "engine": "generic",
+      "baseUrl": "https://atsu.moe"
+    },
+    {
+      "lang": "en",
+      "nsfw": false,
+      "render": "browser",
+      "version": 1,
+      "options": {
+        "listPath": "manga"
+      },
+      "note": "Blocks automatic requests, so open it once in the built-in browser if asked. Unverified: written without being able to open the site from here. If lists or chapters come up empty, adjust the options.",
+      "id": "arenascans",
+      "name": "Arena Scans",
+      "engine": "themesia",
+      "baseUrl": "https://arenascans.org"
+    },
+    {
+      "lang": "all",
+      "nsfw": true,
+      "render": "http",
+      "version": 1,
+      "options": {
+        "imageHost": "i.nhentai.net",
+        "thumbHost": "t.nhentai.net",
+        "defaultQuery": "language:english",
+        "excludeTags": ""
+      },
+      "note": "EXPLICIT 18+ content. Type a gallery number in the search box to open it. Behind Cloudflare: open the built-in browser once if asked.",
+      "id": "nhentai",
+      "name": "nhentai",
+      "engine": "nhentai",
+      "baseUrl": "https://nhentai.net"
     }
   ]
 }

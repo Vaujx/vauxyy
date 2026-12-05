@@ -15,6 +15,8 @@ paste `https://github.com/vaujx/vauxyy`. Then search, pick a site, tap **Add**, 
 |------------|-------------------------------------------|
 | `madara`   | the Madara / WP Manga WordPress theme     |
 | `themesia` | the MangaThemesia (MangaReader) theme     |
+| `generic`  | any other site, configured from `options` (see CONTRIBUTING.md) |
+| `nhentai`  | nhentai.net's JSON API (18+; must set `"nsfw": true`) |
 
 ## Cloudflare and JavaScript
 
@@ -26,6 +28,11 @@ shared. Sources that only show chapters after JavaScript runs can set `"render":
 ## Adding a site
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Run `python3 scripts/validate.py` before you push.
+
+## 18+ sources
+
+Entries with `"nsfw": true` are hidden unless the person turns on *Show 18+ sources*. Adding one, and
+opening it the first time, shows an age and legality confirmation.
 
 ## Content and responsibility
 

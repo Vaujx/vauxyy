@@ -2,7 +2,7 @@
 """Checks index.json against the vauxyy schema 1 rules the Paperly app enforces."""
 import json, re, sys
 
-ENGINES = {"madara", "themesia"}      # keep in sync with Engines.known in the app
+ENGINES = {"madara", "themesia", "generic", "nhentai"}      # keep in sync with Engines.known in the app
 RENDER = {"http", "browser"}
 
 def main(path="index.json"):
@@ -35,8 +35,22 @@ def main(path="index.json"):
             errors.append(f"{where}: render must be http or browser")
         if not isinstance(s.get("version", 1), int) or s.get("version", 1) < 1:
             errors.append(f"{where}: version must be a whole number >= 1")
-        if not isinstance(s.get("options", {}), dict):
+        opts = s.get("options", {})
+        if not isinstance(opts, dict):
             errors.append(f"{where}: options must be an object")
+            opts = {}
+        for name in ("seriesRegex", "chapterRegex"):
+            try:
+                re.compile(opts.get(name, "") or "x")
+            except re.error as e:
+                errors.append(f"{where}: options.{name} is not a valid regular expression ({e})")
+        if s.get("engine") == "generic":
+            for part in filter(None, (opts.get("sections") or "").split(";")):
+                sec_name, _, sec_path = part.partition("|")
+                if not sec_name.strip() or not sec_path.strip().startswith("/"):
+                    errors.append(f"{where}: options.sections entries look like Name|/path (got '{part}')")
+        if s.get("engine") == "nhentai" and not s.get("nsfw"):
+            errors.append(f"{where}: nhentai sources must set nsfw to true")
     if errors:
         print("\n".join(errors)); sys.exit(1)
     print(f"{path}: OK, {len(sources)} source(s)")
