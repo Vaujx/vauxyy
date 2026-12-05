@@ -150,7 +150,7 @@
     {
       "lang": "all",
       "nsfw": true,
-      "render": "http",
+      "render": "browser",
       "version": 1,
       "options": {
         "imageHost": "i.nhentai.net",
