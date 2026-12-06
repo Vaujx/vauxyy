@@ -163,6 +163,36 @@
       "name": "nhentai",
       "engine": "nhentai",
       "baseUrl": "https://nhentai.net"
+    },
+    {
+      "lang": "en",
+      "nsfw": false,
+      "render": "browser",
+      "version": 1,
+      "options": {
+        "searchPath": "/browser?keyword={query}",
+        "preferScanlators": ""
+      },
+      "note": "Needs the Comix engine (app update). Several scanlators upload each chapter; only one copy of each chapter is shown. Unverified: written without seeing the site's pages. If lists or chapters come up empty, adjust the options.",
+      "id": "comix",
+      "name": "Comix",
+      "engine": "comix",
+      "baseUrl": "https://comix.to"
+    },
+    {
+      "lang": "en",
+      "nsfw": false,
+      "render": "browser",
+      "version": 1,
+      "options": {
+        "searchPath": "/browser?keyword={query}",
+        "preferScanlators": ""
+      },
+      "note": "Mirror of Comix (comix.to). Use this one if comix.to is down or in maintenance. Needs the Comix engine (app update).",
+      "id": "comix-ws",
+      "name": "Comix (mirror)",
+      "engine": "comix",
+      "baseUrl": "https://comix.ws"
     }
   ]
 }
