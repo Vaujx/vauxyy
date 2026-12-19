@@ -151,14 +151,14 @@
       "lang": "all",
       "nsfw": true,
       "render": "browser",
-      "version": 1,
+      "version": 2,
       "options": {
-        "imageHost": "i.nhentai.net",
-        "thumbHost": "t.nhentai.net",
+        "imageHost": "",
+        "thumbHost": "",
         "defaultQuery": "language:english",
         "excludeTags": ""
       },
-      "note": "EXPLICIT 18+ content. Type a gallery number in the search box to open it. Behind Cloudflare: open the built-in browser once if asked.",
+      "note": "EXPLICIT 18+ content. Type a gallery number in the search box to open it. Behind Cloudflare: open the built-in browser once if asked. v2: falls back to reading the site's pages when its JSON API is blocked, and picks the right image server (i1, i2, i3...) by itself.",
       "id": "nhentai",
       "name": "nhentai",
       "engine": "nhentai",
@@ -193,6 +193,72 @@
       "name": "Comix (mirror)",
       "engine": "comix",
       "baseUrl": "https://comix.ws"
+    },
+    {
+      "id": "omegascans",
+      "name": "Omega Scans",
+      "lang": "en",
+      "engine": "heancms",
+      "baseUrl": "https://omegascans.org",
+      "nsfw": true,
+      "render": "http",
+      "version": 1,
+      "options": {
+        "apiUrl": "https://api.omegascans.org"
+      },
+      "note": "Mostly mature series. Reads the site's JSON API at api.omegascans.org. Paid chapters are marked (paid) and will not open. Unverified: written without being able to open the site from here. If lists or chapters come up empty, check the engine and options."
+    },
+    {
+      "id": "lhtranslation",
+      "name": "LHTranslation",
+      "lang": "en",
+      "engine": "madara",
+      "baseUrl": "https://lhtranslation.net",
+      "nsfw": false,
+      "render": "http",
+      "version": 1,
+      "options": {
+        "listPath": "manga"
+      },
+      "note": "Madara site. May include some mature series. Unverified: written without being able to open the site from here. If lists or chapters come up empty, check the engine and options."
+    },
+    {
+      "id": "weebcentral",
+      "name": "Weeb Central",
+      "lang": "en",
+      "engine": "weebcentral",
+      "baseUrl": "https://weebcentral.com",
+      "nsfw": false,
+      "render": "http",
+      "version": 1,
+      "options": {},
+      "note": "Own engine (the site loads lists with HTMX). Lists can include mature series. Unverified: written without being able to open the site from here. If lists or chapters come up empty, check the engine and options."
+    },
+    {
+      "id": "mangatown",
+      "name": "MangaTown",
+      "lang": "en",
+      "engine": "mangatown",
+      "baseUrl": "https://www.mangatown.com",
+      "nsfw": false,
+      "render": "http",
+      "version": 1,
+      "options": {},
+      "note": "Own engine. The site shows one page image per address, so opening a chapter takes a moment (one request per page). Unverified: written without being able to open the site from here. If lists or chapters come up empty, check the engine and options."
+    },
+    {
+      "id": "ravenscans",
+      "name": "Raven Scans",
+      "lang": "en",
+      "engine": "themesia",
+      "baseUrl": "https://ravenscans.org",
+      "nsfw": false,
+      "render": "http",
+      "version": 1,
+      "options": {
+        "listPath": "manga"
+      },
+      "note": "MangaThemesia site. If lists come up empty, try engine \"madara\" or render \"browser\". Unverified: written without being able to open the site from here. If lists or chapters come up empty, check the engine and options."
     }
   ]
 }
