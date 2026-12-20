@@ -242,9 +242,11 @@
       "baseUrl": "https://www.mangatown.com",
       "nsfw": false,
       "render": "http",
-      "version": 1,
-      "options": {},
-      "note": "Own engine. The site shows one page image per address, so opening a chapter takes a moment (one request per page). Unverified: written without being able to open the site from here. If lists or chapters come up empty, check the engine and options."
+      "version": 2,
+      "options": {
+        "gapMs": "120"
+      },
+      "note": "Own engine. The site shows one page image per address, so opening a chapter takes a moment (one request per page, about 8 per second). Unverified: written without being able to open the site from here. If lists or chapters come up empty, check the engine and options."
     },
     {
       "id": "ravenscans",
