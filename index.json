@@ -150,8 +150,23 @@
     {
       "lang": "all",
       "nsfw": true,
+      "render": "http",
+      "version": 3,
+      "options": {
+        "gapMs": "150",
+        "popularPath": "language/english/popular"
+      },
+      "note": "EXPLICIT 18+ content. Reads nhentai.xxx, which has no JSON API, so lists, tags and galleries come from its pages. Type a gallery number in the search box to open it. Use Tags to include or exclude tags; the first included tag is fast, extra tags and excluded tags are checked gallery by gallery, so those lists load more slowly. Unverified: written from the site's public pages without being able to run it here.",
+      "id": "nhentai",
+      "name": "nhentai",
+      "engine": "hentaiera",
+      "baseUrl": "https://nhentai.xxx"
+    },
+    {
+      "lang": "all",
+      "nsfw": true,
       "render": "browser",
-      "version": 2,
+      "version": 1,
       "options": {
         "imageHost": "",
         "thumbHost": "",
@@ -159,8 +174,8 @@
         "excludeTags": ""
       },
       "note": "EXPLICIT 18+ content. Type a gallery number in the search box to open it. Behind Cloudflare: open the built-in browser once if asked. v2: falls back to reading the site's pages when its JSON API is blocked, and picks the right image server (i1, i2, i3...) by itself.",
-      "id": "nhentai",
-      "name": "nhentai",
+      "id": "nhentai-net",
+      "name": "nhentai.net (official site)",
       "engine": "nhentai",
       "baseUrl": "https://nhentai.net"
     },
