@@ -1,3 +1,4 @@
+
 {
   "name": "vauxyy",
   "schema": 1,
@@ -261,7 +262,7 @@
       "options": {
         "gapMs": "120"
       },
-      "note": "Own engine. The site shows one page image per address, so opening a chapter takes a moment (one request per page, about 8 per second). Unverified: written without being able to open the site from here. If lists or chapters come up empty, check the engine and options."
+      "note": "Own engine. The site shows one page image per address, so opening a chapter takes a moment (one request per page, about 8 per second). Unverified: written without being able to open it here. If lists or chapters come up empty, check the engine and options."
     },
     {
       "id": "ravenscans",
@@ -276,6 +277,21 @@
         "listPath": "manga"
       },
       "note": "MangaThemesia site. If lists come up empty, try engine \"madara\" or render \"browser\". Unverified: written without being able to open the site from here. If lists or chapters come up empty, check the engine and options."
+    },
+    {
+      "id": "doujiva",
+      "name": "Doujiva",
+      "lang": "all",
+      "engine": "generic",
+      "baseUrl": "https://doujiva.com",
+      "nsfw": true,
+      "render": "browser",
+      "version": 1,
+      "options": {
+        "sections": "Latest Uploads|/;Popular Today|/",
+        "pageParam": "page"
+      },
+      "note": "Experimental 18+ source. Doujiva page structure and generic engine compatibility have not yet been verified. Metadata and access should be tested before release."
     }
   ]
 }
